@@ -1,5 +1,8 @@
 Notepads
 
+GET
+ - Since is idempotente and safe, ir can ue caching. For this reason, a well-done GET API makes code maintence easier over time. It`s important to use pagination for this resource
+
 POST can be used in exceptional cases:
 - for deleting a resources
    -  Ex: elasticsearch
