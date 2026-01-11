@@ -2,7 +2,7 @@ Notepads
 
 POST can be used in exceptional cases:
 - for deleting a resources
-   -  Ex: 
+   -  Ex: elasticsearch
       ```
        POST /products/_delete
        Content-type: json
