@@ -25,3 +25,10 @@ POST can be used in exceptional cases:
        }   
       ```
 
+PUT x CRUD can be used in some cases:
+ - cancel
+   - ` PUT /orders/1/_cancel` 
+   - `or:  POST /orders/1/_cancel` 
+ 
+
+
